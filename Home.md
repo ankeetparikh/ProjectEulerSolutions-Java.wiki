@@ -1,4 +1,4 @@
-This is my collection of Project Euler Solutions. I started out coding these in Java, but have now expanded to using Python and Mathematica as well. I follow the one-minute rule, which says that the code for each problem should run in less than a minute. Feel free to take a look around!
-Note: Some of these files do not actually have solutions. Often, I start coding the solution and it does not turn out to work. 
+This is my collection of Project Euler solutions in Java. The actual struggle of "solving" the problem using pen paper, and my brain is not presented here, but many solutions do provide explanations of what is going on. Feel free to look around, but please do not look at the codes for problems you have not solved. 
+Friend Key: 587454_66687c7278fe7beea4bbbafcfc183798
 <img src = "https://projecteuler.net/profile/slicedclementines.png">
 
