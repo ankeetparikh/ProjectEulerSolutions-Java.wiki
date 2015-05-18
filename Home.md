@@ -3,5 +3,6 @@ This is my collection of Project Euler solutions in Java. The actual struggle of
 <br>
 Friend Key: 587454_66687c7278fe7beea4bbbafcfc183798
 <br>
+<br>
 <img src = "https://projecteuler.net/profile/slicedclementines.png">
 
